@@ -4,6 +4,8 @@
 
 *A low-cost, single-layer, through-hole MPPT buck charger on one snap-apart board, with an ESP32-C3 controller that also works as a standalone DC watt meter.*
 
+Turunan dari [Fugu MPPT](https://www.instructables.com/DIY-1kW-MPPT-Solar-Charge-Controller/) karya **Angelo Casimiro (ASCAS)**. Lihat [kredit dan asal desain](#kredit-dan-asal-desain).
+
 ![Tampilan 3D SnapMPPT](dokumen/3D-Gabungan-v1.png)
 
 > [!WARNING]
@@ -63,5 +65,26 @@ Fiturnya: pengisian MPPT, halaman web di jaringan lokal, OLED, dan MQTT discover
 - [ ] Uji PCB daya dengan arus kecil
 - [ ] Uji suhu dan arus penuh
 
-## Rujukan
-Terinspirasi dari proyek **Fugu MPPT** (DIY 1kW Open Source MPPT Solar Charge Controller) dan [**Fugu2**](https://github.com/fl4p/Fugu2). Tidak ada berkas dari kedua proyek itu di repositori ini.
+## Kredit dan asal desain
+SnapMPPT **bukan desain dari nol**. Rangkaiannya adalah turunan dari Fugu MPPT, yang dirombak menjadi versi 1 lapis berkomponen kaki tembus.
+
+| Sumber | Pembuat | Yang dipakai di sini |
+|---|---|---|
+| [**Fugu MPPT**: DIY 1kW MPPT Solar Charge Controller](https://www.instructables.com/DIY-1kW-MPPT-Solar-Charge-Controller/) (2021), [firmware](https://github.com/AngeloCasi/FUGU-ARDUINO-MPPT-FIRMWARE), [video](https://www.youtube.com/watch?v=ShXNJM6uHLM) | **Angelo Casimiro** ([ASCAS](https://www.instructables.com/member/ASCAS) / AngeloCasi) | Desain induk: konsep dan rangkaian dasar buck sinkron dengan ESP32 |
+| [**Fugu2**](https://github.com/fl4p/Fugu2) dan [fugu-mppt-firmware](https://github.com/fl4p/fugu-mppt-firmware) (Apache-2.0) | [**fl4p**](https://github.com/fl4p) | Ide firmware: MOSFET bawah dimatikan lebih awal dan sapuan MPPT berkala. Kodenya ditulis sendiri, tidak disalin |
+
+**Urutan turunannya:** Fugu MPPT -> gambar ulang di EasyEDA -> revisi 30 A -> SnapMPPT.
+
+**Yang diubah di SnapMPPT:**
+- PCB daya dan controller dipisah dalam satu papan yang bisa dipatahkan.
+- Controller memakai ESP32-C3 dan INA226, dan bisa berdiri sendiri sebagai watt meter.
+- Tata letak baru: 1 lapis, komponen kaki tembus.
+- Saklar panel memakai MOSFET di sisi negatif.
+- Firmware baru dengan halaman web dan Home Assistant.
+
+Firmware memakai pustaka [U8g2](https://github.com/olikraus/u8g2) dan [OneWire](https://github.com/PaulStoffregen/OneWire). Desain, firmware, dan dokumentasi dibuat dengan bantuan Claude (Anthropic).
+
+Pembuat Fugu MPPT dan Fugu2 tidak terlibat dalam proyek ini. Kesalahan di SnapMPPT bukan tanggung jawab mereka.
+
+## Lisensi
+Artikel Fugu MPPT di Instructables berlisensi [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Karena itu berkas perangkat keras dan dokumen SnapMPPT memakai lisensi yang sama: **cantumkan kredit, bukan untuk tujuan komersial, dan turunannya memakai lisensi yang sama.** Lisensi firmware belum ditentukan.
