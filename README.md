@@ -9,7 +9,9 @@ Turunan dari [Fugu MPPT](https://www.instructables.com/DIY-1kW-MPPT-Solar-Charge
 ![Tampilan 3D SnapMPPT](dokumen/3D-Gabungan-v1.png)
 
 > [!WARNING]
-> **Belum pernah dicetak dan belum diuji di alat nyata.** Yang sudah diperiksa baru berkas desain, build firmware, dan simulasi. Semua angka listrik di sini adalah hitungan. Jangan dipakai tanpa pengawasan, MCB DC, dan sekring baterai.
+> **DESAIN PCB BELUM TERUJI.** Papan ini belum pernah dicetak, dirakit, atau dicoba di alat nyata. Yang sudah diperiksa baru berkas desain, build firmware, dan simulasi. Semua angka listrik di sini adalah hitungan. Bila tetap ingin mencoba, risikonya ditanggung sendiri: mulai dari arus kecil, pasang MCB DC dan sekring baterai, dan jangan ditinggal.
+>
+> *This PCB design is UNTESTED. It has never been manufactured or powered on. Build at your own risk.*
 
 ## Kenapa dibuat
 - **Murah:** PCB 1 lapis dengan komponen kaki tembus, tanpa SMD lepasan.
@@ -46,6 +48,8 @@ SOLAR- bukan GND. Jangan menyambungkan keduanya.
 Setelah papan dipatahkan, tambahkan kabel J7 ke J106, J9 kaki 3 ke J103 kaki 2, dan J3 ke J103 kaki 1.
 
 ## Mencetak PCB
+**Desain PCB belum teruji.** Cetak 1 keping dulu.
+
 - Pakai [`Gerber-Gabungan-v1.zip`](gerber/Gerber-Gabungan-v1.zip): FR4 1 lapis, 1,6 mm. Catatan untuk pabrik ada di dalam ZIP.
 - Jalur daya sengaja tanpa solder mask. Tebalkan dengan timah atau kawat.
 - Cocokkan dulu komponen asli dengan cetakan kertas skala 1:1.
