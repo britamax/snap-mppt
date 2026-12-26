@@ -10,6 +10,7 @@ Status: berhasil di-build untuk ESP32-C3, 33 uji di PC lolos (27 inti, 6 laporan
 - Butuh rangkaian baru: ALE ke GPIO8, D5 1N5819 (anoda DRV_SD, katoda ALE), R7 1k, C4 10nF. Tanpa sambungan ALE pengisian ditolak (`ALE PUTUS`).
 
 ## Cara pakai
+- Pasang tanpa PlatformIO: lihat [`siap-pasang/`](siap-pasang).
 - Build dan unggah: `pio run -e c3 -t upload`. Pio ada di `%USERPROFILE%\.platformio\penv\Scripts\pio.exe`.
 - Uji: tambahkan `%USERPROFILE%\.platformio\packages\toolchain-gccmingw32\bin` ke PATH, lalu `pio test -e native -vv`.
 - Uji lebih cepat: jalankan `.pio/build/native/program.exe <sisa> <bagi>` (mis. `0 8` sampai `7 8`) bersamaan.

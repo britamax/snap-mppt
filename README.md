@@ -55,6 +55,9 @@ Setelah papan dipatahkan, tambahkan kabel J7 ke J106, J9 kaki 3 ke J103 kaki 2, 
 - Cocokkan dulu komponen asli dengan cetakan kertas skala 1:1.
 
 ## Firmware
+**Tanpa PlatformIO:** pakai berkas `.bin` di [`firmware/siap-pasang/`](firmware/siap-pasang), bisa dipasang lewat browser.
+
+**Dari kode sumber:**
 ```
 cd firmware
 pio run -e c3 -t upload
