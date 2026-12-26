@@ -1,0 +1,7 @@
+# Hanya di komputer pembuat
+/kerja/
+/arsip/
+BACA-DULU.md
+.pio/
+__pycache__/
+*.pyc

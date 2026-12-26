@@ -1,0 +1,132 @@
+{
+  "name": "MPPT Gabungan",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-23 11:15:31",
+  "updated_at": "2026-12-23 11:15:31",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "PCB daya dan controller MPPT dalam satu papan, bisa dipatahkan",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "2a088ddc16f68a19",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "325bcbf85ad65e5e": {
+        "uuid": "325bcbf85ad65e5e",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "d10f6fefd6b2789a": {
+        "uuid": "d10f6fefd6b2789a",
+        "name": "Skematik PCB Daya",
+        "board": "325bcbf85ad65e5e",
+        "source": "",
+        "version": "1798127731101",
+        "updateTime": 1798127731101
+      }
+    },
+    "sheets": {
+      "99d1182e8b82ca94": {
+        "uuid": "99d1182e8b82ca94",
+        "title": "1 Panel dan Baterai",
+        "schematic_uuid": "d10f6fefd6b2789a",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798125796068",
+        "updateTime": 1798125796068
+      },
+      "e08a214fb4611fa1": {
+        "uuid": "e08a214fb4611fa1",
+        "title": "2 Driver MOSFET",
+        "schematic_uuid": "d10f6fefd6b2789a",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798125797823",
+        "updateTime": 1798125797823
+      },
+      "b5b48af34f8dee3d": {
+        "uuid": "b5b48af34f8dee3d",
+        "title": "3 Konektor dan 12V",
+        "schematic_uuid": "d10f6fefd6b2789a",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798126345418",
+        "updateTime": 1798126345418
+      },
+      "5542f6cc014b505b": {
+        "uuid": "5542f6cc014b505b",
+        "title": "4 Controller Daya dan Sensor",
+        "schematic_uuid": "d10f6fefd6b2789a",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798127521538",
+        "updateTime": 1798127521538
+      },
+      "b26604fb677e0224": {
+        "uuid": "b26604fb677e0224",
+        "title": "5 Controller Kontrol",
+        "schematic_uuid": "d10f6fefd6b2789a",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798127731101",
+        "updateTime": 1798127731101
+      }
+    },
+    "pcbs": {
+      "23a90201645b56ad": {
+        "uuid": "23a90201645b56ad",
+        "title": "PCB1",
+        "board": "325bcbf85ad65e5e",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798213582955",
+        "updateTime": 1798213582955
+      }
+    },
+    "panels": {
+      "1b665fdd8c705a25": {
+        "uuid": "1b665fdd8c705a25",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "2a088ddc16f68a19",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
